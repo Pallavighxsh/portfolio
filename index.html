@@ -78,8 +78,6 @@
 
 
 
-
-
 </main>
 
 <footer class="site-footer" id="contact"><div class="container">
@@ -89,10 +87,13 @@
 <p class="card ct-subtext">I’ve worked in a small publishing team, so I’m used to wearing several hats. Tell me what you’re building and where the content, the product or the visuals feel stuck. I’ll start with a skeleton so we’re on the same page before anything gets polished.</p>
 <div class="card footer-info"><div><div class="footer-heading">email</div><a href="mailto:pallavighosh09@gmail.com" class="footer-link">pallavighosh09@gmail.com</a></div>
 <div><div class="footer-heading">elsewhere</div><div class="footer-socials"><a href="https://www.linkedin.com/in/pallavighxsh/" target="_blank" rel="noopener">linkedin</a><a href="https://pallavighxsh.wordpress.com/" target="_blank" rel="noopener">wordpress blog</a><a href="https://www.chess.com/blog/Pallavighxsh" target="_blank" rel="noopener">chess blog</a></div></div></div></div>
-<div><form class="contact-form" id="contactForm">
-<div class="form-row"><input type="text" id="fn" placeholder="your name" required><input type="email" id="fe" placeholder="your email" required></div>
-<textarea id="fm" placeholder="tell me about your brand" required></textarea>
-<div class="form-footer"><span class="form-note">Your message is important to me. Please wait 24 hours so that I can give a thoughtful reply.</span><button type="submit" class="contact-btn btn-primary">send message →</button></div></form></div>
+<div><div class="card contact-highlight" style="padding:32px;display:flex;flex-direction:column;gap:16px;justify-content:center;height:100%">
+<div class="footer-heading">message me</div>
+<h3 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin:0">Tell me what you’re building. I’d love to hear about it.</h3>
+<a href="mailto:pallavighosh09@gmail.com" class="footer-link" style="font-size:clamp(1.1rem,2.6vw,1.6rem);font-weight:600;word-break:break-all">pallavighosh09@gmail.com</a>
+<p class="form-note">Drop me an email or a LinkedIn message. I reply within 24 hours, thoughtfully.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:4px"><a href="mailto:pallavighosh09@gmail.com" class="btn-primary contact-btn">email me →</a><a href="https://www.linkedin.com/in/pallavighxsh/" target="_blank" rel="noopener" class="btn-secondary">message on linkedin →</a></div>
+</div></div>
 </div>
 <div class="card footer-bottom"><p>© 2026 Pallavi Ghosh · built with curiosity, Inkscape and a bit too much chess</p></div>
 </div></footer>
@@ -157,48 +158,8 @@
     else if (e.key === 'ArrowRight') show(idx + 1);
   });
 })();
-  (function () {
-  var form = document.getElementById('contactForm');
-  if (!form) return;
-  var btn = form.querySelector('.contact-btn');
-  var note = form.querySelector('.form-note');
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var original = btn.textContent;
-    btn.disabled = true;
-    btn.textContent = 'sending…';
-
-    fetch('https://formsubmit.co/ajax/pallavighosh09@gmail.com', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({
-        name: document.getElementById('fn').value,
-        email: document.getElementById('fe').value,
-        message: document.getElementById('fm').value,
-        _subject: 'New message from your portfolio',
-        _replyto: document.getElementById('fe').value,
-        _captcha: 'false'
-      })
-    })
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        if (data.success === 'true' || data.success === true) {
-          form.reset();
-          btn.textContent = 'sent ✓';
-          note.textContent = 'Thanks! Your message is on its way.';
-        } else {
-          throw new Error('failed');
-        }
-      })
-      .catch(function () {
-        btn.textContent = original;
-        note.textContent = 'Something went wrong. Please email me directly at pallavighosh09@gmail.com.';
-      })
-      .finally(function () {
-        setTimeout(function () { btn.disabled = false; btn.textContent = original; }, 3000);
-      });
-  });
-})();
 </script>
-<script src="script.js"></script></body></html>
+
+<script src="script.js"></script>
+</body>
+</html>
