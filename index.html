@@ -1,802 +1,204 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Pallavi Ghosh: Portfolio</title>
-  <meta name="description" content="Content strategist, publisher, chess thinker, and hobby app builder.">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pallavi Ghosh: Content strategist who codes and designs</title>
+<meta name="description" content="Content strategist who also codes and designs. Open to small-team roles.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header class="nav"><div class="container nav-inner">
+<a href="#" class="nav-logo" data-pop="hi again 👋 I follow you around" data-pop-below><span>Hello!</span> I am Pallavi <span>Ghosh.</span></a>
+<nav class="nav-links"><a href="#skills">what i bring</a><a href="#about">about</a><a href="#p-automation">automation</a><a href="#writing">writing</a><a href="#work">design</a><a href="#websites">web &amp; apps</a><a href="#page-bottom" onclick="window.scrollTo({top:document.documentElement.scrollHeight,behavior:'smooth'});return false;" class="nav-pill">✨ say hello</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="container hero-grid">
+<div class="hero-main">
+<div class="hero-top"><div class="avatar-pop" data-pop="hi! yes, that’s really me 👋"><div class="hero-avatar"><span aria-hidden="true">PG</span><img src="images/profile-pic.jpg" alt="Pallavi Ghosh" width="132" height="132" onerror="this.remove()"></div></div><div>
+<span class="hero-tag" data-pop="three hats, one head 🎩" data-pop-below>content strategist · codes &amp; designs</span>
+<h1 class="hero-name">A content strategist <br>who <em>also codes and designs</em></h1></div></div>
+<p class="hero-bio">I plan the content, build the thing it lives in and design how it looks and feels. I’ve done all three inside one small publishing team, so I’m used to owning a problem from idea to shipped. I’m looking for a small team where that range is useful. My taste: modern, clean, with one quirky detail hiding in it.</p>
+<div class="hero-cta"><a href="#skills" class="btn-primary" data-pop="the short version of me ✨">→ what i bring</a><a href="#work" class="btn-secondary">→ see the work</a><a href="#page-bottom" onclick="window.scrollTo({top:document.documentElement.scrollHeight,behavior:'smooth'});return false;" class="btn-secondary">→ say hello</a></div>
+<div class="hero-chip-groups">
+<div class="chip-group"><span class="chip-title">📊 strategy</span><span class="chip">content strategy</span><span class="chip">audience growth</span><span class="chip">editorial systems</span></div>
+<div class="chip-group"><span class="chip-title">🏗️ building</span><span class="chip">JavaScript</span><span class="chip">web apps</span><span class="chip">automation</span></div>
+<div class="chip-group"><span class="chip-title">🎨 identity</span><span class="chip">brand systems</span><span class="chip">logos</span><span class="chip">colour &amp; type</span></div>
+<div class="chip-group"><span class="chip-title">📚 editorial</span><span class="chip">book covers</span><span class="chip">infographics</span><span class="chip">social formats</span></div>
+</div></div>
+<div class="hero-side">
+<a href="#p-phi" class="hero-card" data-pop="my day job and my favourite sandbox 🏢" data-pop-below><h3>PHI Learning →</h3><p>One brand, many formats</p></a>
+<a href="#p-continuum" class="hero-card"><h3>The Continuum →</h3><p>A journal that needed a face</p></a>
+<a href="#p-selector" class="hero-card" data-pop="friends + hunger = this app 🍜" data-pop-below><h3>Restaurant Selector →</h3><p>Dinner plans, as a game</p></a>
+<a href="#p-engine" class="hero-card" data-pop="e4 is a personality trait ♟️" data-pop-below><h3>Engine Pawn →</h3><p>Chess, as a web app</p></a>
+<a href="#p-codeclub" class="hero-card" data-pop="mischief, but make it vector 😈" data-pop-below><h3>Code Club →</h3><p>A logo with a bit of mischief</p></a>
+<a href="#writing" class="hero-card"><h3>Writing →</h3><p>Essays, ideas & strategy</p></a>
+</div></div></section>
 
-  <!-- Styles -->
-  <link rel="stylesheet" href="styles.css">
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-</head>
-
-<body>
-
-  <!-- =========================
-       NAVIGATION
-  ========================== -->
-  <header class="nav">
-    <div class="container nav-inner">
-      <a href="#" class="nav-logo">
-        <span>Hello!</span> I am Pallavi <span>Ghosh.</span>
-      </a>
-
-      <nav class="nav-links">
-        <a href="#about">about</a>
-        <a href="#mindset">mindset</a>
-        <a href="#projects">projects</a>
-        <a href="#writing">writing and design</a>
-
-        <a 
-          href="http://pallavighxsh.wordpress.com/" 
-          target="_blank" 
-          rel="noopener noreferrer"
-          class="nav-pill"
-        >
-          ✍️ blog
-        </a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-
-    <section class="hero">
-  <div class="container hero-grid">
-
-    <!-- LEFT: Identity -->
-    <div class="hero-main">
-
-      <div class="hero-top">
-        <div class="hero-avatar">
-          <img 
-            src="https://journal.phindia.com/images/experts/Pallavi%20Ghosh.jpeg" 
-            alt="Pallavi Ghosh portrait"
-          >
-        </div>
-
-        <div>
-          <span class="hero-tag">
-            content strategist · indie builder
-          </span>
-
-          <h1 class="hero-name">
-            I build things that are <br>
-            <em>useful and business-aligned</em>
-          </h1>
-        </div>
-      </div>
-
-      <p class="hero-bio">
-        I work in publishing, think in chess patterns, write about books and digital strategy, 
-        and occasionally build small apps when I should probably be asleep.
-      </p>
-
-      <!-- CTA ROW -->
-      <div class="hero-cta">
-        <a href="#projects" class="btn-primary">→ view projects</a>
-        <a href="#writing" class="btn-secondary">→ read blog</a>
-        <a 
-          href="https://www.linkedin.com/in/pallavighxsh/" 
-          target="_blank"
-          class="btn-linkedin"
-        >
-          in
-        </a>
-      </div>
-
-      <!-- INTEREST CHIPS -->
-      <div class="hero-chip-groups">
-
-  <div class="chip-group">
-    <span class="chip-title">♟️ thinking</span>
-    <span class="chip">chess ed-tech</span>
-    <span class="chip">opening theory</span>
-    <span class="chip">chess psychology</span>
-  </div>
-
-  <div class="chip-group">
-    <span class="chip-title">✍️ writing</span>
-    <span class="chip">essays</span>
-    <span class="chip">storytelling</span>
-    <span class="chip">long-form</span>
-  </div>
-
-  <div class="chip-group">
-    <span class="chip-title">📊 strategy</span>
-    <span class="chip">content strategy</span>
-    <span class="chip">growth</span>
-    <span class="chip">audience</span>
-  </div>
-
-  <div class="chip-group">
-    <span class="chip-title">🏗️ building</span>
-    <span class="chip">side projects</span>
-    <span class="chip">web experiments</span>
-    <span class="chip">tools</span>
-  </div>
-
+<section class="page-section" id="skills"><div class="container">
+<div class="section-header"><div class="section-dot dot-peach"></div><h2 class="section-title">what i bring to a small team</h2><div class="section-line"></div></div>
+<div class="card intro span3" style="margin-bottom:14px"><p class="intro-text">My experience is one small team in publishing. What I offer is range: three skill sets that usually need three hires, each backed by something I’ve shipped.</p></div>
+<div class="skills-grid">
+<div class="card skill-card" data-pop="plans first, pixels later 🗺️"><div class="skill-icon">📊</div><h3>Strategy</h3><p>Content systems that scale, built around what an audience needs.</p><ul><li>Designed the textbook <em>74 Topics in Literary Theory</em></li><li>Built <em>The Continuum</em>, an academic journal from PHI Learning</li><li>Digital marketing, certified at the Indian School of Business</li><li>Long-form essays on publishing and digital strategy</li></ul></div>
+<div class="card skill-card" data-pop="if I do it twice, I automate it 🤖"><div class="skill-icon">🏗️</div><h3>Building</h3><p>I turn a workflow or an idea into a working tool.</p><ul><li>JavaScript web apps: Engine Pawn, Restaurant Selector, a Literary Theory quiz generator</li><li>A scraping and outreach pipeline, designed around rate limits</li><li>Present Me: PowerPoint decks generated from Excel and HTML templates</li><li>Shipped on GitHub Pages, Vercel and Render</li></ul></div>
+<div class="card skill-card" data-pop="pretty, but make it consistent 📐"><div class="skill-icon">🎨</div><h3>Design</h3><p>Brand assets that hold together across formats.</p><ul><li>A PHI Learning system across catalogues, timelines, author calls and social carousels</li><li>Logos, covers and invitations in Inkscape, Illustrator and Adobe Express</li><li>UI and prototypes in Figma, then built in HTML, CSS and JS</li><li>Colour and type systems designed to be reused</li></ul></div>
 </div>
+<div class="card note" data-pop="saying “still learning” is a feature, not a bug 🌱"><p><strong>How I work:</strong> I build first and refine later, I learn by doing, and I care how things feel to use. <strong>Still learning:</strong> production backends and team engineering workflows. I’d rather say so than bluff.</p></div>
+</div></section>
+
+<section class="page-section" id="about"><div class="container">
+<div class="section-header"><div class="section-dot dot-peach"></div><h2 class="section-title">about</h2><div class="section-line"></div></div>
+<div class="about-grid">
+<div class="card about-bio-card"><div class="about-role">Content strategist · PHI Learning Pvt. Ltd.</div>
+<p class="about-bio-text">Hi, I’m Pallavi, a <mark class="kw">content strategist who codes and designs</mark>. Since Oct 2022 I’ve worked in <mark class="kw">brand strategy at PHI Learning</mark>, an academic publisher. It’s a small team and my only workplace, so I never specialised: I’ve planned content, shipped products and built the tools around them. What I offer is breadth, ownership and fast learning, not years at big-company scale.</p>
+<p class="about-bio-text">The products I’ve designed include <em>74 Topics in Literary Theory</em>, a textbook aligned to modern students’ needs, and <em>The Continuum</em>, an academic journal. I start with the idea: what a brand is trying to say and what someone should feel in the first second. One design usually has to work as a catalogue cover, a social tile and a printed flyer.</p>
+<p class="about-bio-text">I know the <mark class="kw">Adobe Creative Suite</mark>, but right now I’m working in <mark class="kw">Inkscape</mark>, a free alternative that’s just as great. I also design in <mark class="kw">Figma</mark> and use <mark class="kw">vibe coding</mark> to prototype fast. My taste runs <mark class="kw">modern, clean and minimal</mark>, with something quirky tucked in. Outside work I keep a <mark class="kw">blog on literature, media and modern life</mark> and play a lot of chess.</p>
+</div>
+<div class="card about-edu-card edu-card"><div class="about-edu-title">education</div>
+<div class="edu-item"><div class="edu-main"><span>King’s College London</span><span class="edu-year">2020–21</span></div><div class="edu-degree">MA, Contemporary Literature, Culture &amp; Theory</div></div>
+<div class="edu-item"><div class="edu-main"><span>King’s College London</span><span class="edu-year">2017–20</span></div><div class="edu-degree">BA, English Literature</div></div>
+<div class="edu-item"><div class="edu-main"><span>Indian School of Business</span><span class="edu-year">2023</span></div><div class="edu-degree">Professional Certificate, Digital Marketing</div></div>
+</div>
+<div class="card about-edu-card tools-card" id="tools"><div class="about-edu-title">toolkit</div>
+<div class="tool" data-pop="free, and just as great 💚">Inkscape <span>vector art (my current go-to)</span></div><div class="tool">Adobe Express <span>layouts</span></div><div class="tool">Colour &amp; type systems <span>consistency</span></div><div class="tool" data-pop="where layouts get tried on first ✨">Figma <span>ui + prototypes</span></div><div class="tool" data-pop="ideas become clickable, fast ⚡">Vibe coding <span>fast prototyping</span></div><div class="tool" data-pop="the only Adobe app I reach for 🖋️">Adobe Illustrator <span>vector art</span></div><div class="tool" data-pop="for when the deadline is today ⏱️">Canva <span>quick social</span></div><div class="tool">HTML, CSS &amp; JS <span>front-end builds</span></div><div class="tool" data-pop="the quiet hero behind Present Me 📊">Excel + HTML templates <span>report automation</span></div><div class="tool" data-pop="politely, with rate limits 🕷️">Web scraping <span>research pipelines</span></div><div class="tool" data-pop="home of the long-form rambles 📝">WordPress <span>long-form blog</span></div><div class="tool" data-pop="ship it, then polish it 🚢">GitHub Pages · Vercel · Render <span>shipping</span></div></div>
+</div><div class="about-approach" id="approach"><div class="section-header"><div class="section-dot dot-lavender"></div><h3 class="section-title">how i think and work</h3><div class="section-line"></div></div><div class="mindset-grid"><div class="card mindset-card" data-pop="colour does a lot of talking 🎨"><span><span class="em">🎨</span> colour psychology first</span><span class="mindset-sub">Colour changes how people feel before they read a word. It makes a bigger difference than most people expect, so I start there.</span></div><div class="card mindset-card"><span><span class="em">🧼</span> modernise everything</span><span class="mindset-sub">I like modern, clean, minimalist design: clear communication with bold ambitions.</span></div><div class="card mindset-card" data-pop="something quirky is hiding in every project 👀"><span><span class="em">🧪</span> be experimental</span><span class="mindset-sub">I love being unique. There will always be something quirky or avant-garde in my work, because that’s the style I believe in.</span></div><div class="card mindset-card" data-pop="one design, many lives ♻️"><span><span class="em">🧩</span> reusable assets, not one-offs</span><span class="mindset-sub">My designs aren’t a single piece. They already lay the foundation of a design system.</span></div><div class="card mindset-card" data-pop="my gut gets a vote 🗳️"><span><span class="em">💭</span> purpose, with emotion</span><span class="mindset-sub">A goal matters, but people aren’t always logical. I tend to follow intuition over logic.</span></div><div class="card mindset-card" data-pop="draft 1 is the skeleton 💀"><span><span class="em">✏️</span> two drafts, always</span><span class="mindset-sub">Draft 1 is just the skeleton: a rough direction to show you where I’m heading before the main first draft. That way we’re all on the same page.</span></div><div class="card mindset-card" data-pop="yes, I’m thinking about chess right now ♟️"><span><span class="em">♟️</span> chess → systems thinking</span><span class="mindset-sub">I naturally break problems into patterns, trade-offs and long-term positioning.</span></div><div class="card mindset-card"><span><span class="em">📖</span> publishing shapes products</span><span class="mindset-sub">Content isn’t decoration. It is the product experience.</span></div><div class="card mindset-card" data-pop="ship the skeleton, fix the rest 🔨"><span><span class="em">🔨</span> build first, learn by doing</span><span class="mindset-sub">Momentum beats perfection. Execution reveals what theory hides.</span></div></div></div></div></section>
+
+
+<section class="page-section" id="p-automation"><div class="container"><div class="section-header"><div class="section-dot dot-mint"></div><h2 class="section-title">automation · built to save time</h2><div class="section-line"></div><span class="section-count">2 tools</span></div><div class="gallery g2">
+<div class="card intro"><p class="intro-text">Outreach</p><p class="intro-sub">A scraping and outreach system for academic datasets and faculty discovery. I designed the process creatively to avoid rate-limit problems, turning fragmented university data into a structured pipeline.</p><p class="problem"><b>🎯 personal problem solved:</b><span>finding faculty by hand meant endless tabs, so I made the computer do it.</span></p><div class="intro-chips"><span class="chip chip-mint">scraping</span><span class="chip chip-mint">data pipelines</span></div><a class="btn-primary visit" href="https://github.com/Pallavighxsh/outreach" target="_blank" rel="noopener noreferrer">view code →</a></div>
+<div class="card intro"><p class="intro-text">Present Me</p><p class="intro-sub">Generates PowerPoint presentations from structured Excel inputs and HTML templates, to automate repetitive reporting and bridge data, design and output.</p><p class="problem"><b>🎯 personal problem solved:</b><span>I’d rather spend a week automating than one afternoon rebuilding the same deck.</span></p><div class="intro-chips"><span class="chip chip-mint">automation</span><span class="chip chip-mint">productivity</span></div><a class="btn-primary visit" href="https://github.com/Pallavighxsh/present_me" target="_blank" rel="noopener noreferrer">view code →</a></div></div></div></section>
+
+<section class="page-section" id="writing"><div class="container"><div class="section-header"><div class="section-dot dot-rose"></div><h2 class="section-title">writing</h2><div class="section-line"></div></div>
+<div class="card intro span3" style="margin-bottom:14px"><p class="intro-text">Writing is where most of my ideas begin. It’s how I test clarity and refine thinking.</p><p class="intro-sub">Two places where that happens: long-form essays and chess analysis.</p></div>
+<div class="gallery g2">
+<a class="card intro" href="https://pallavighxsh.wordpress.com/" target="_blank" rel="noopener noreferrer"><div class="intro-chips" style="margin:0 0 8px"><span class="chip chip-lavender">long-form</span></div><p class="intro-text">WordPress blog</p><p class="intro-sub">Essays on book publishing, digital strategy and how content shapes product thinking. Read →</p></a>
+<a class="card intro" href="https://www.chess.com/blog/Pallavighxsh" target="_blank" rel="noopener noreferrer"><div class="intro-chips" style="margin:0 0 8px"><span class="chip chip-mint">analysis</span></div><p class="intro-text">Chess blog</p><p class="intro-sub">Game analysis, study notes and breakdowns of positions, patterns and decisions. Explore →</p></a>
+
+</div></div></section>
+
+<section class="page-section" id="work"><div class="container"><div class="section-header"><div class="section-dot dot-peach"></div><h2 class="section-title">selected work</h2><div class="section-line"></div></div><div class="card intro span3" style="margin-bottom:28px"><p class="intro-text">Seven projects, one habit: <em>find the one idea a brand can own, then repeat it everywhere.</em></p><p class="intro-sub">Tap any piece to see it larger, and use the arrow keys to flip through a project.</p><div class="intro-chips"><span class="chip chip-lavender">identity</span><span class="chip chip-lavender">editorial</span><span class="chip chip-lavender">events</span></div></div><div class="section-header" id="p-phi"><div class="section-dot dot-lavender"></div><h3 class="section-title">PHI Learning · brand system</h3><div class="section-line"></div><span class="section-count">7 pieces</span></div><div class="gallery g2" data-group="PHI Learning"><button class="card shot" data-cap="PHI Learning ecosystem flyer"><div class="frame"><img src="images/phi-ecosystem.webp" alt="PHI Learning ecosystem flyer"></div><div class="shot-cap"><div class="shot-title">Learning ecosystem</div><p class="shot-desc">A network of subject icons grows out of an open book, turning a feature list into one memorable image.</p></div></button><button class="card shot" data-cap="Catalogue cover"><div class="frame"><img src="images/phi-catalogue.webp" alt="Catalogue cover"></div><div class="shot-cap"><div class="shot-title">Catalogue cover</div><p class="shot-desc">Rounded panels and a clear hierarchy make a dense catalogue feel approachable.</p></div></button><button class="card shot" data-cap="Publish with PHI Learning: author call"><div class="frame"><img src="images/Publish%20with%20PHI%20Learning.png" alt="Publish with PHI Learning: author call" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Publish with us</div><p class="shot-desc">An author-recruitment poster: a patchwork open book, a magnifying glass and three benefit pills in a warm pastel palette.</p></div></button><button class="card shot" data-cap="63 years timeline"><div class="frame"><img src="images/phi-63-years.webp" alt="63 years timeline"></div><div class="shot-cap"><div class="shot-title">63 years timeline</div><p class="shot-desc">Six decades of heritage as a colour-coded, ten-step timeline with a gold “63” as the hero.</p></div></button><div class="card intro span3"><p class="intro-text">One publisher, many formats.</p><p class="intro-sub">This is the project I know best, because I work here. A calm blue and violet palette and one recurring motif, the learning ecosystem, hold a catalogue, an author call and a 63-year timeline together, and carry into social formats too.</p><div class="intro-chips"><span class="chip chip-lavender">brand consistency</span><span class="chip chip-lavender">infographic</span><span class="chip chip-lavender">print + social</span></div></div></div><div class="sub-header"><span class="sub-title">New titles 2026 · social carousel</span><div class="section-line"></div></div><div class="gallery" data-group="PHI social carousel"><button class="card shot" data-cap="New Titles 2026 carousel: cover slide"><div class="frame"><img src="images/01-cover.png" alt="New Titles 2026 carousel: cover slide" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Cover slide</div><p class="shot-desc">A bookshelf scene and an open book carry the headline: 23 new books, January to November 2026.</p></div></button><button class="card shot" data-cap="New Titles 2026 carousel: slide 2 of 7"><div class="frame"><img src="images/02-slide.png" alt="New Titles 2026 carousel: slide 2 of 7" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Slide 2 of 7</div><p class="shot-desc">Four titles on pastel cards, each with its month, author, one-line pitch and price.</p></div></button><button class="card shot" data-cap="New Titles 2026 carousel: slide 3 of 7"><div class="frame"><img src="images/03-slide.png" alt="New Titles 2026 carousel: slide 3 of 7" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Slide 3 of 7</div><p class="shot-desc">The same grid in a new background colour, so swiping feels like turning pages.</p></div></button><div class="card intro span3"><p class="intro-text">A seven-slide carousel that makes a booklist easy to swipe.</p><p class="intro-sub">One layout repeated across slides, with a colour per book card and the slide count in the corner. The first three slides are shown here.</p><div class="intro-chips"><span class="chip chip-mint">social carousel</span><span class="chip chip-mint">layout system</span><span class="chip chip-mint">colour coding</span></div></div></div><div class="section-header" id="p-continuum"><div class="section-dot dot-mint"></div><h3 class="section-title">The Continuum · academic journal</h3><div class="section-line"></div><span class="section-count">2 pieces</span></div><div class="gallery" data-group="The Continuum"><button class="card shot sq" data-cap="Continuum logo, white on blue"><div class="frame"><img src="images/continuum-logo-white.webp" alt="Continuum logo, white on blue"></div><div class="shot-cap"><div class="shot-title">Logo · white on blue</div><p class="shot-desc">A “C” wrapping an infinity loop, white on a soft blue grid for flyers.</p></div></button><button class="card shot sq" data-cap="Continuum logo, black on gradient"><div class="frame"><img src="images/continuum-logo-black.webp" alt="Continuum logo, black on gradient"></div><div class="shot-cap"><div class="shot-title">Logo · black on gradient</div><p class="shot-desc">The same mark in solid black on a mint-to-blue gradient for light backgrounds.</p></div></button><div class="card intro "><p class="intro-text">A new journal has to look credible from day one.</p><p class="intro-sub">The infinity-style mark and sky-to-violet palette carry across flyers, promos and covers.</p><div class="intro-chips"><span class="chip chip-mint">logo</span><span class="chip chip-mint">versatility</span><span class="chip chip-mint">visual consistency</span></div></div></div><div class="section-header" id="p-covers"><div class="section-dot dot-rose"></div><h3 class="section-title">Cover · book</h3><div class="section-line"></div><span class="section-count">1 piece</span></div><div class="gallery" data-group="Covers"><button class="card shot" data-cap="Broken Ladder, Sonal Singh"><div class="frame"><img src="images/broken-ladder-cover.webp" alt="Broken Ladder, Sonal Singh"></div><div class="shot-cap"><div class="shot-title">Broken Ladder</div><p class="shot-desc">A paper-cut split portrait, a fractured ladder and a teal seam say “hidden divides” before a word is read.</p></div></button><div class="card intro "><p class="intro-text">One cover, one belief: the idea comes first.</p><p class="intro-sub">A book about hidden social hierarchies, told through one strong central image.</p><div class="intro-chips"><span class="chip chip-rose">concept-led</span><span class="chip chip-rose">paper-cut texture</span><span class="chip chip-rose">cover typography</span></div></div></div><div class="section-header"><div class="section-dot dot-peach"></div><h3 class="section-title" id="p-philosophy">Philosophy blog · identity</h3><div class="section-line"></div><span class="section-count">3 pieces</span></div><div class="gallery" data-group="Philosophy blog"><div class="card intro span3"><p class="intro-text">One gradient, three typographic personalities.</p><p class="intro-sub">Type does all the talking: an isometric cube, a wobbling “SANITY” and a long-shadow stack.</p><div class="intro-chips"><span class="chip chip-peach">typography</span><span class="chip chip-peach">gradient system</span><span class="chip chip-peach">social tiles</span></div></div><button class="card shot sq" data-cap="A Blog About Philosophy"><div class="frame"><img src="images/philosophy-cube.webp" alt="A Blog About Philosophy"></div><div class="shot-cap"><div class="shot-title">The cube</div><p class="shot-desc">Repeated type folded into an isometric block.</p></div></button><button class="card shot sq" data-cap="Who Likes Sanity Anyway? warp"><div class="frame"><img src="images/philosophy-wobble.webp" alt="Who Likes Sanity Anyway? warp"></div><div class="shot-cap"><div class="shot-title">The wobble</div><p class="shot-desc">Distorted letterforms let the word act out its meaning.</p></div></button><button class="card shot sq" data-cap="Who Likes Sanity Anyway? shadow"><div class="frame"><img src="images/philosophy-shadow.webp" alt="Who Likes Sanity Anyway? shadow"></div><div class="shot-cap"><div class="shot-title">The long shadow</div><p class="shot-desc">Mono caps meet a serif, with a stepped shadow for depth.</p></div></button></div><div class="section-header" id="p-codeclub"><div class="section-dot dot-mint"></div><h3 class="section-title">Code Club · logo</h3><div class="section-line"></div><span class="section-count">2 pieces</span></div><div class="gallery" data-group="Code Club"><button class="card shot sq" data-cap="Code Club logo, gradient"><div class="frame"><img src="images/codeclub-colour.webp" alt="Code Club logo, gradient"></div><div class="shot-cap"><div class="shot-title">Logo · on colour</div><p class="shot-desc">Curly braces frame a cloud-and-lightning cut-out filled with real code. The gradient version suits social.</p></div></button><button class="card shot sq" data-cap="Code Club logo, white"><div class="frame"><img src="images/codeclub-white.webp" alt="Code Club logo, white"></div><div class="shot-cap"><div class="shot-title">Logo · on white</div><p class="shot-desc">The everyday workhorse, clean on any background.</p></div></button><div class="card intro "><p class="intro-text">A mark that holds up anywhere.</p><p class="intro-sub">Code, power and a bit of mischief, framed by the braces every coder knows.</p><div class="intro-chips"><span class="chip chip-mint">logo</span><span class="chip chip-mint">versatility</span></div></div></div><div class="section-header" id="p-parley"><div class="section-dot dot-peach"></div><h3 class="section-title">Parley · fictional brand mark</h3><div class="section-line"></div><span class="section-count">2 pieces</span></div><div class="gallery" data-group="P logo"><button class="card shot sq" data-cap="Parley P logo, warm gradient"><div class="frame"><img src="images/parley-warm.webp" alt="Parley P logo, warm gradient"></div><div class="shot-cap"><div class="shot-title">Logo · warm gradient</div><p class="shot-desc">A monoline P inside a broken orbit of arcs, on a sunset gradient for cover art and social.</p></div></button><button class="card shot sq" data-cap="Parley P logo, neon on dark"><div class="frame"><img src="images/parley-neon.webp" alt="Parley P logo, neon on dark"></div><div class="shot-cap"><div class="shot-title">Logo · neon on dark</div><p class="shot-desc">Pastel neon green on a black-to-grey fade for the player and night-mode screens.</p></div></button><div class="card intro "><p class="intro-text">Parley: a made-up podcast network for long, unhurried conversations.</p><p class="intro-sub">I invented the brand first so the logo had a job to do: sound like a conversation, look like a letter, and shrink to an app icon.</p><div class="intro-chips"><span class="chip chip-peach">fictional brand</span><span class="chip chip-peach">podcast identity</span><span class="chip chip-peach">logo design</span></div></div><div class="thoughts"><div class="card thought"><h4>🔊 Arcs as sound travelling</h4><p>The rings spread out from the bowl of the P like sound leaving a speaker, so the mark reads as audio without drawing a microphone or headphones.</p></div><div class="card thought"><h4>🪑 The gap is an open seat</h4><p>The outer arc is deliberately cut at both ends so the shape never closes. It’s a small invitation for the listener to pull up a chair and join in.</p></div><div class="card thought"><h4>🌗 Two moods, one mark</h4><p>Warm sunset tones keep it friendly on covers and social posts. Neon green on dark suits the player and night listening, where the green doubles as a “live” signal.</p></div></div></div><div class="section-header" id="p-events"><div class="section-dot dot-lavender"></div><h3 class="section-title">Events &amp; invitations</h3><div class="section-line"></div><span class="section-count">4 pieces</span></div><div class="sub-header"><span class="sub-title">Community meet-ups · ISB</span><div class="section-line"></div></div><div class="gallery" data-group="ISB meet-ups"><button class="card shot sq" data-cap="ISB informal meet-up"><div class="frame"><img src="images/isb-meetup.webp" alt="ISB informal meet-up"></div><div class="shot-cap"><div class="shot-title">Informal meet-up</div><p class="shot-desc">Hot pink on plum, playful and casual, for a coffee-in-hand catch-up.</p></div></button><button class="card shot sq" data-cap="ISB Delhi NCR alumni meet"><div class="frame"><img src="images/isb-alumni.webp" alt="ISB Delhi NCR alumni meet"></div><div class="shot-cap"><div class="shot-title">Delhi NCR alumni meet</div><p class="shot-desc">A graduation-cap dove carries the message on warm brown.</p></div></button><div class="card intro "><p class="intro-text">Same community, two moods.</p><p class="intro-sub">One invite says “come as you are”, the other says “this is an occasion”. Both lead with the time and place.</p><div class="intro-chips"><span class="chip chip-sky">alumni</span><span class="chip chip-sky">save the date</span><span class="chip chip-sky">tone &amp; mood</span></div></div></div><div class="sub-header"><span class="sub-title">Birthday dinner invitations</span><div class="section-line"></div></div><div class="gallery" data-group="Birthday invites"><button class="card shot sq" data-cap="Birthday dinner, floral"><div class="frame"><img src="images/birthday-floral.webp" alt="Birthday dinner, floral"></div><div class="shot-cap"><div class="shot-title">Floral &amp; elegant</div><p class="shot-desc">Terracotta and sage, retro and elegant, with a swirling portrait.</p></div></button><button class="card shot sq" data-cap="Birthday dinner, playful"><div class="frame"><img src="images/birthday-playful.webp" alt="Birthday dinner, playful"></div><div class="shot-cap"><div class="shot-title">Watercolour &amp; playful</div><p class="shot-desc">A heart balloon and a cat on a cake for a lighter, sweeter feel.</p></div></button><div class="card intro "><p class="intro-text">One dinner, two personalities.</p><p class="intro-sub">The same details, designed for a classy table or a giggly one. The art sets the dress code before the guests arrive.</p><div class="intro-chips"><span class="chip chip-rose">personal</span><span class="chip chip-rose">illustration</span><span class="chip chip-rose">colour palette</span></div></div></div><div class="card note"><p>Different briefs, same instinct: pick a strong visual idea, give it room, and let colour and type carry the feeling.</p></div></div></section><section class="page-section" id="websites"><div class="container"><div class="section-header"><div class="section-dot dot-lavender"></div><h2 class="section-title">website designs</h2><div class="section-line"></div></div><div class="card intro span3"><p class="intro-text">Five sites, one habit: <em>design the interface around what the visitor wants to do next.</em></p><p class="intro-sub">Tap any screen to see it larger, and use the arrow keys to move through a site.</p><div class="intro-chips"><span class="chip chip-lavender">web apps</span><span class="chip chip-lavender">landing pages</span><span class="chip chip-lavender">ui design</span></div></div></div></section><section class="page-section web-proj" id="p-selector"><div class="container"><div class="section-header"><div class="section-dot dot-peach"></div><h3 class="section-title">The Restaurant Selector · where do we eat?</h3><div class="section-line"></div><span class="section-count">3 screens</span></div><div class="gallery web" data-group="Restaurant Selector" data-wide><div class="card intro span3"><p class="intro-text">Where to eat is a group decision. So I turned it into a game, because my friends and I have clearly proven we can’t do it like adults.</p><p class="intro-sub">Here’s what you’re looking at: every day off, someone would ask “so… where should we eat?” and the whole group would answer “I’m fine with anything.” An hour later, nobody had eaten and everyone was cranky. So I built this. Pick the mall, tap away any place someone refuses to go to, then let the Wheel, Knockout, Slots or Pick a piece choose for you. It’s the one decision in our friend group nobody can be blamed for, because the wheel did it. Yes, there’s confetti: a big decision deserves a small party. I designed the identity and built every interaction myself.</p><p class="problem"><b>🎯 personal problem solved:</b><span>my friends and I could never agree on where to eat on our days off, so I built something that decides for us.</span></p><div class="intro-chips"><span class="chip chip-peach">javascript</span><span class="chip chip-peach">interactive web app</span><span class="chip chip-peach">ui/ux</span></div><a class="btn-primary visit" href="https://pallavighxsh.github.io/chess-club-dinner-plans/" target="_blank" rel="noopener noreferrer">visit site →</a></div><button class="card shot lead" data-cap="Restaurant Selector: Home"><div class="frame"><img src="images/selector-home.jpg" alt="Restaurant Selector: Home" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Home</div><p class="shot-desc">Mall filters, a tap-to-exclude restaurant list and four selection methods, with a bold serif headline and a knight.</p></div></button><button class="card shot" data-cap="Restaurant Selector: Wheel"><div class="frame"><img src="images/selector-wheel.jpg" alt="Restaurant Selector: Wheel" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Wheel mode</div><p class="shot-desc">A custom-built spinning wheel with every restaurant on its own coloured slice.</p></div></button><button class="card shot" data-cap="Restaurant Selector: Result"><div class="frame"><img src="images/selector-result-flow.jpg" alt="Restaurant Selector: Result" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">The result</div><p class="shot-desc">Confetti, then a card with price per person, rating and a drinks estimate.</p></div></button></div></div></section>
+<section class="page-section web-proj" id="p-engine"><div class="container"><div class="section-header"><div class="section-dot dot-mint"></div><h3 class="section-title">Engine Pawn · chess web app</h3><div class="section-line"></div><span class="section-count">1 screen</span></div><div class="gallery web" data-group="Engine Pawn" data-wide><div class="card intro span3"><p class="intro-text">A chess app that tries to turn intuition into something you can analyse.</p><p class="intro-sub">I love chess and I love interfaces, so this one was inevitable. Set up any position, ask for a take and see where the structure holds.</p><p class="problem"><b>🎯 personal problem solved:</b><span>I couldn’t explain why a position felt good or bad, so I built myself a second opinion.</span></p><div class="intro-chips"><span class="chip chip-mint">web app</span><span class="chip chip-mint">chess</span><span class="chip chip-mint">systems thinking</span></div><a class="btn-primary visit" href="https://enginepawn.vercel.app" target="_blank" rel="noopener">visit site →</a></div><button class="card shot lead" data-cap="Engine Pawn: Analyse any position"><div class="frame"><img src="images/web-engine-pawn.webp" alt="Engine Pawn: Analyse any position" width="1800" height="1023" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Analyse any position</div><p class="shot-desc">Set up pieces on a playable board, then hit Analyze Position for a take. Undo, a captured-pieces tally and a colour-cycling theme sit alongside.</p></div></button></div></div></section><section class="page-section web-proj"><div class="container"><div class="section-header"><div class="section-dot dot-lavender"></div><h3 class="section-title">Literary Theory · quiz generator</h3><div class="section-line"></div><span class="section-count">4 screens</span></div><div class="gallery web" data-group="PHI quiz generator" data-wide><div class="card intro span3"><p class="intro-text">Literary theory has a reputation for being dense. I wanted the quiz to feel friendly.</p><p class="intro-sub">It sits beside the book 74 Topics in Literary Theory and borrows its navy, sky blue and lavender, so the two feel like one family.</p><p class="problem"><b>🎯 personal problem solved:</b><span>Cramming theory the night before a seminar, so I built the quiz I wish I’d had.</span></p><div class="intro-chips"><span class="chip chip-lavender">education</span><span class="chip chip-lavender">content design</span><span class="chip chip-lavender">brand consistency</span></div><a class="btn-primary visit" href="https://literary-theory.vercel.app/" target="_blank" rel="noopener">visit site →</a></div><button class="card shot lead" data-cap="PHI Learning quiz generator: Type a topic"><div class="frame"><img src="images/web-phi-quiz-topic.webp" alt="PHI Learning quiz generator: Type a topic" width="1800" height="1022" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Type a topic</div><p class="shot-desc">Enter any topic, such as structuralism, and generate a quiz right beside the book it supports.</p></div></button><button class="card shot" data-cap="PHI Learning quiz generator: One question at a time"><div class="frame"><img src="images/web-phi-quiz-question.webp" alt="PHI Learning quiz generator: One question at a time" width="1800" height="1024" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">One question at a time</div><p class="shot-desc">Multiple choice with a reveal button and back and next controls.</p></div></button><button class="card shot" data-cap="PHI Learning quiz generator: Hover states"><div class="frame"><img src="images/web-phi-quiz-hover.webp" alt="PHI Learning quiz generator: Hover states" width="1800" height="1038" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Hover states</div><p class="shot-desc">The next button lights up in sky blue as the pointer approaches.</p></div></button><button class="card shot" data-cap="PHI Learning quiz generator: Free resource"><div class="frame"><img src="images/web-phi-quiz-email.webp" alt="PHI Learning quiz generator: Free resource" width="1800" height="1024" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Free resource</div><p class="shot-desc">Readers can email themselves the full question set; institutions that bulk order skip the step.</p></div></button></div></div></section><section class="page-section web-proj"><div class="container"><div class="section-header"><div class="section-dot dot-peach"></div><h3 class="section-title" id="p-chessbase">ChessBase India · personal redesign experiment</h3><div class="section-line"></div><span class="section-count">6 screens</span></div><div class="gallery web" data-group="ChessBase concept" data-wide><div class="card intro span3"><p class="intro-text">A personal experiment, not a ChessBase project.</p><p class="intro-sub"><strong>I’m not associated with ChessBase in any way, and they had no part in this.</strong> I redesigned their front end for fun, to play with motion, immersive layouts and live-board interactions. Design notes on the page explain each change.</p><p class="problem"><b>🎯 personal problem solved:</b><span>I kept redesigning their front page in my head, so I finally built it out.</span></p><div class="intro-chips"><span class="chip chip-peach">personal experiment</span><span class="chip chip-peach">ui/ux</span><span class="chip chip-peach">javascript</span></div><a class="btn-primary visit" href="https://chessbase-demo.onrender.com" target="_blank" rel="noopener">visit site →</a></div><button class="card shot lead" data-cap="Personal ChessBase India redesign experiment: Hero"><div class="frame"><img src="images/web-chessbase-hero.webp" alt="Personal ChessBase India redesign experiment: Hero" width="1800" height="1022" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Hero</div><p class="shot-desc">A tilted live board beside a huge two-colour headline sets the tone.</p></div></button><button class="card shot" data-cap="Personal ChessBase India redesign experiment: Shop banner and news ticker"><div class="frame"><img src="images/web-chessbase-ticker.webp" alt="Personal ChessBase India redesign experiment: Shop banner and news ticker" width="1800" height="1022" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Shop banner and news ticker</div><p class="shot-desc">A shop strip and a scrolling pink ticker keep the news moving above the opening position.</p></div></button><button class="card shot" data-cap="Personal ChessBase India redesign experiment: Puzzle grid"><div class="frame"><img src="images/web-chessbase-grid.webp" alt="Personal ChessBase India redesign experiment: Puzzle grid" width="1800" height="1022" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Puzzle grid</div><p class="shot-desc">A featured card, photography and gradient tiles sit in one curved-border grid.</p></div></button><button class="card shot" data-cap="Personal ChessBase India redesign experiment: Spotlight hub"><div class="frame"><img src="images/web-chessbase-spotlight.webp" alt="Personal ChessBase India redesign experiment: Spotlight hub" width="1800" height="1021" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Spotlight hub</div><p class="shot-desc">A new featured-articles section: the two-column layout becomes a puzzle grid with curved borders, current but still clearly chess.</p></div></button><button class="card shot" data-cap="Personal ChessBase India redesign experiment: Stats and stories grid"><div class="frame"><img src="images/web-chessbase-stories.webp" alt="Personal ChessBase India redesign experiment: Stats and stories grid" width="1800" height="1022" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Stats and stories grid</div><p class="shot-desc">The single-column article list becomes a grid, so new stories stay on screen longer and are easier to reach.</p></div></button><button class="card shot" data-cap="Personal ChessBase India redesign experiment: Live standings"><div class="frame"><img src="images/web-chessbase-standings.webp" alt="Personal ChessBase India redesign experiment: Live standings" width="1800" height="1024" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Live standings</div><p class="shot-desc">Rating, score, progress bars and live-status chips turn a results table into something to watch.</p></div></button></div></div></section><section class="page-section web-proj"><div class="container"><div class="section-header"><div class="section-dot dot-mint"></div><h3 class="section-title">code_along() · frontend exploration</h3><div class="section-line"></div><span class="section-count">6 screens</span></div><div class="gallery web" data-group="code_along" data-wide><div class="card intro span3"><p class="intro-text">A sandbox where I practise hierarchy, spacing and interaction.</p><p class="intro-sub">Dark, a little code-flavoured, and full of hover effects I couldn’t resist.</p><p class="problem"><b>🎯 personal problem solved:</b><span>no brief, no deadline: I needed a playground, so I invented a community.</span></p><div class="intro-chips"><span class="chip chip-mint">frontend</span><span class="chip chip-mint">ui systems</span><span class="chip chip-mint">dark UI</span></div><a class="btn-primary visit" href="https://pallavighxsh.github.io/code_along-/" target="_blank" rel="noopener">visit site →</a></div><button class="card shot lead" data-cap="code_along(): Home"><div class="frame"><img src="images/web-codealong-home.webp" alt="code_along(): Home" width="1800" height="1022" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Home</div><p class="shot-desc">A glowing code snippet sits between the About, Sessions and Mentors cards.</p></div></button><button class="card shot" data-cap="code_along(): Mentors and chart"><div class="frame"><img src="images/web-codealong-mentors.webp" alt="code_along(): Mentors and chart" width="1800" height="1024" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Mentors and chart</div><p class="shot-desc">A mentor list and a Together vs Solo pie chart back up the community pitch with data.</p></div></button><button class="card shot" data-cap="code_along(): Join and impact"><div class="frame"><img src="images/web-codealong-join.webp" alt="code_along(): Join and impact" width="1800" height="1022" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Join and impact</div><p class="shot-desc">A glowing pointer follows the cursor, and cards light up cyan when hovered.</p></div></button><button class="card shot" data-cap="code_along(): Events and services"><div class="frame"><img src="images/web-codealong-events.webp" alt="code_along(): Events and services" width="1800" height="1027" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Events and services</div><p class="shot-desc">Tilted list cards straighten and glow as you hover over them.</p></div></button><button class="card shot" data-cap="code_along(): About us"><div class="frame"><img src="images/web-codealong-about.webp" alt="code_along(): About us" width="1800" height="1024" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">About us</div><p class="shot-desc">The story sits beside a bold yellow photograph for contrast.</p></div></button><button class="card shot" data-cap="code_along(): Menu and impact bars"><div class="frame"><img src="images/web-codealong-menu.webp" alt="code_along(): Menu and impact bars" width="1800" height="1021" loading="lazy" decoding="async"></div><div class="shot-cap"><div class="shot-title">Menu and impact bars</div><p class="shot-desc">A grid dropdown menu, gradient impact bars and a join form.</p></div></button></div></div></section>
 
-    </div>
 
-    <!-- RIGHT: Bento Cards -->
-    <div class="hero-side">
 
-      <div class="hero-card">
-        <h3>Currently</h3>
-        <p>Building small tools + refining content systems</p>
-      </div>
-
-      <div class="hero-card">
-        <h3>Thinking about</h3>
-        <p>Chess patterns, audience growth & digital publishing</p>
-      </div>
-
-      <a href="#projects" class="hero-card link-card">
-        <h3>Projects →</h3>
-        <p>Apps, experiments & builds</p>
-      </a>
-
-      <a href="#writing" class="hero-card link-card">
-        <h3>Writing →</h3>
-        <p>Essays, ideas & strategy</p>
-      </a>
-
-    </div>
-
-  </div>
-</section>
-  
-
-      <!-- =========================
-         ABOUT SECTION
-    ========================== -->
-    <section class="page-section" id="about">
-      <div class="container">
-
-        <!-- Section Header -->
-        <div class="section-header">
-          <div class="section-dot dot-peach"></div>
-          <h2 class="section-title">about</h2>
-          <div class="section-line"></div>
-        </div>
-
-        <div class="about-grid">
-
-          <!-- Bio / Work -->
-          <div class="card about-bio-card">
-            <div class="about-role">
-              Brand Strategist · PHI Learning Pvt. Ltd.
-            </div>
-            <div class="about-since">
-              Oct 2022 — Present
-            </div>
-
-            <p class="about-bio-text">
-              I'm a content strategist working at the intersection of audience development, 
-              storytelling, and growth. I design content systems that scale, build educational 
-              products, and occasionally ship experimental products.
-
-              The products I've designed include '74 topics in Literary Theory', a textbook aligned to the modern students' needs, and 'The Continuum and Academic Journal by PHI Learning'. I also developed a quiz generating app for Literary Theory, featured in the projects section below.
-            </p>
-          </div>
-
-          <!-- Education -->
-          <div class="card about-edu-card">
-            <div class="about-edu-title">education</div>
-
-            <div class="edu-list">
-
-              <div class="edu-item">
-                <div class="edu-main">
-                  <div class="edu-school">King's College London</div>
-                  <div class="edu-year">2020–21</div>
-                </div>
-                <div class="edu-degree">
-                  MA, Contemporary Literature, Culture &amp; Theory
-                </div>
-              </div>
-
-               <div class="edu-item">
-                <div class="edu-main">
-                  <div class="edu-school">King's College London</div>
-                  <div class="edu-year">2017–20</div>
-                </div>
-                <div class="edu-degree">
-                  BA, English Literature
-                </div>
-              </div>
-
-              <div class="edu-item">
-                <div class="edu-main">
-                  <div class="edu-school">Indian School of Business</div>
-                  <div class="edu-year">2023</div>
-                </div>
-                <div class="edu-degree">
-                  Professional Certificate, Digital Marketing
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- =========================
-         MINDSET SECTION
-    ========================== -->
-    <section class="page-section" id="mindset">
-      <div class="container">
-
-        <!-- Section Header (aligned with rest of site now) -->
-        <div class="section-header">
-          <div class="section-dot dot-lavender"></div>
-          <h2 class="section-title">how i think</h2>
-          <div class="section-line"></div>
-        </div>
-
-        <div class="mindset-grid">
-
-          <div class="card mindset-card">
-            ♟️ chess → systems thinking  
-            <span class="mindset-sub">
-              I naturally break problems into patterns, trade-offs, and long-term positioning.
-            </span>
-          </div>
-
-          <div class="card mindset-card">
-            📖 publishing shapes products  
-            <span class="mindset-sub">
-              Content isn’t decoration—it *is* the product experience.
-            </span>
-          </div>
-
-          <div class="card mindset-card">
-            🔨 build first, refine later  
-            <span class="mindset-sub">
-              Momentum beats perfection. Iteration creates clarity.
-            </span>
-          </div>
-
-          <div class="card mindset-card">
-            ✨ feel matters  
-            <span class="mindset-sub">
-              Good design isn’t just usable—it’s intuitive, memorable, and human.
-            </span>
-          </div>
-
-          <div class="card mindset-card">
-            🔍 learn by doing  
-            <span class="mindset-sub">
-              Execution reveals what theory hides.
-            </span>
-          </div>
-
-          <div class="card mindset-card">
-            🧩 systems over goals  
-            <span class="mindset-sub">
-              Good systems make goals inevitable.
-            </span>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-<!-- =========================
-     PROJECTS SECTION
-========================== -->
-<section class="page-section" id="projects">
-  <div class="container">
-
-    <!-- Section Header -->
-    <div class="section-header">
-      <div class="section-dot dot-lavender"></div>
-      <h2 class="section-title">projects</h2>
-      <div class="section-line"></div>
-    </div>
-
-    <!-- Section Intro -->
-    <div class="card projects-intro">
-      <p class="projects-intro-text">
-        I build small, intentional products at the intersection of content, systems, and usability.
-        Most of these start as questions—<em>how can this be simpler, smarter, or more intuitive?</em>
-      </p>
-      <p class="projects-intro-sub">
-        These are less “portfolio pieces” and more working prototypes of how I think.
-      </p>
-    </div>
-
-    <div class="bento-grid">
-
-      <!-- FEATURED PROJECT -->
-      <article class="bento-card wide featured">
-        <div class="card-thumb thumb-lavender">
-          <span>♞</span>
-          <span class="card-year">2025</span>
-        </div>
-
-        <div class="card-body">
-          <h3 class="card-title">EnginePawn</h3>
-
-          <p class="card-desc">
-            A chess-focused web app designed to explore structured thinking, gameplay analysis, 
-            and decision-making patterns.
-          </p>
-
-          <p class="card-insight">
-            Built as a way to translate chess intuition into interactive systems—bridging strategy, 
-            learning, and interface design.
-          </p>
-
-          <div class="card-meta">
-            <span class="card-tag chip chip-lavender">chess</span>
-            <span class="card-tag chip chip-lavender">web app</span>
-            <span class="card-tag chip chip-lavender">systems thinking</span>
-          </div>
-
-          <div class="card-footer">
-            <a href="http://enginepawn.vercel.app" target="_blank" class="card-link">
-              explore project →
-            </a>
-          </div>
-        </div>
-      </article>
-
-
-      <!-- LITERARY THEORY -->
-      <article class="bento-card">
-        <div class="card-thumb thumb-mint">
-          <span>📚</span>
-          <span class="card-year">2024</span>
-        </div>
-
-        <div class="card-body">
-          <h3 class="card-title">Literary Theory</h3>
-
-          <p class="card-desc">
-            An educational platform simplifying dense literary theory into accessible, structured modules.
-          </p>
-
-          <p class="card-insight">
-            Focused on clarity and pedagogy—how do you make complex ideas feel intuitive without oversimplifying?
-          </p>
-
-          <div class="card-meta">
-            <span class="card-tag chip chip-mint">education</span>
-            <span class="card-tag chip chip-mint">content design</span>
-          </div>
-
-          <div class="card-footer">
-            <a href="http://literary-theory.vercel.app/" target="_blank" class="card-link">
-              view project →
-            </a>
-          </div>
-        </div>
-      </article>
-
-
- <!-- CHESSBASE REDESIGN CONCEPT -->
-<article class="bento-card">
-  <div class="card-thumb thumb-peach">
-    <span>♟️</span>
-    <span class="card-year">2026</span>
-  </div>
-
-  <div class="card-body">
-    <h3 class="card-title">ChessBase Redesign Concept</h3>
-
-    <p class="card-desc">
-      A cinematic front-end redesign experiment inspired by the visual identity of ChessBase India.
-    </p>
-
-    <p class="card-insight">
-      Built as a UI/UX exploration focused on motion design, immersive layouts, live-board interactions, and modern editorial storytelling for chess media platforms.
-    </p>
-
-    <div class="card-meta">
-      <span class="card-tag chip chip-peach">frontend</span>
-      <span class="card-tag chip chip-peach">ui/ux</span>
-      <span class="card-tag chip chip-peach">javascript</span>
-    </div>
-
-    <div class="card-footer">
-      <a href="https://chessbase-demo.onrender.com" target="_blank" class="card-link">
-        view project →
-      </a>
-    </div>
-  </div>
-</article>
-
-<!-- THE RESTAURANT SELECTOR -->
-<article class="bento-card wide">
-  <div class="card-thumb thumb-sky">
-    <span>🍽️</span>
-    <span class="card-year">2026</span>
-  </div>
-
-  <div class="card-body">
-    <h3 class="card-title">The Restaurant Selector</h3>
-
-    <p class="card-desc">
-      An interactive restaurant-selection app built for chess club dinners,
-      turning the age-old question of where to eat into a game.
-    </p>
-
-    <p class="card-insight">
-      Combines playful interaction with practical utility through multiple
-      selection mechanics, restaurant filtering, and a custom interface
-      designed to make group decisions more fun.
-    </p>
-
-    <div class="card-meta">
-      <span class="card-tag chip chip-sky">javascript</span>
-      <span class="card-tag chip chip-sky">interactive web app</span>
-      <span class="card-tag chip chip-sky">ui/ux</span>
-    </div>
-
-    <div class="card-footer">
-      <a href="https://pallavighxsh.github.io/chess-club-dinner-plans/"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="card-link">
-        explore project →
-      </a>
-    </div>
-  </div>
-</article>
-
-      <!-- OUTREACH -->
-      <article class="bento-card wide">
-        <div class="card-thumb thumb-sky">
-          <span>🔍</span>
-          <span class="card-year">2023</span>
-        </div>
-
-        <div class="card-body">
-          <h3 class="card-title">Outreach</h3>
-
-          <p class="card-desc">
-            A scraping and outreach automation system for academic datasets and faculty discovery. To prevent rate-limiting related issues, I designed the process creatively.
-          </p>
-
-          <p class="card-insight">
-            Designed to reduce manual research time—turning fragmented university data into structured pipelines.
-          </p>
-
-          <div class="card-meta">
-            <span class="card-tag chip chip-sky">scraping</span>
-            <span class="card-tag chip chip-sky">data pipelines</span>
-          </div>
-
-          <div class="card-footer">
-            <a href="https://github.com/Pallavighxsh/outreach" target="_blank" class="card-link">
-              view code →
-            </a>
-          </div>
-        </div>
-      </article>
-
-
-      <!-- CODE ALONG -->
-      <article class="bento-card">
-        <div class="card-thumb thumb-rose">
-          <span>🎨</span>
-          <span class="card-year">2023</span>
-        </div>
-
-        <div class="card-body">
-          <h3 class="card-title">Code Along</h3>
-
-          <p class="card-desc">
-            A frontend exploration project focused on layout systems, responsiveness, and UI polish.
-          </p>
-
-          <p class="card-insight">
-            A sandbox for experimenting with visual hierarchy, spacing systems, and interaction design.
-          </p>
-
-          <div class="card-meta">
-            <span class="card-tag chip chip-rose">frontend</span>
-            <span class="card-tag chip chip-rose">ui systems</span>
-          </div>
-
-          <div class="card-footer">
-            <a href="http://pallavighxsh.github.io/code_along-/" target="_blank" class="card-link">
-              view project →
-            </a>
-          </div>
-        </div>
-      </article>
-
-
-      <!-- PRESENT ME -->
-      <article class="bento-card wide">
-        <div class="card-thumb thumb-butter">
-          <span>📊</span>
-          <span class="card-year">2025</span>
-        </div>
-
-        <div class="card-body">
-          <h3 class="card-title">Present Me</h3>
-
-          <p class="card-desc">
-            A tool that generates PowerPoint presentations from structured Excel inputs and HTML templates.
-          </p>
-
-          <p class="card-insight">
-            Built to automate repetitive reporting workflows—bridging data, design, and output generation.
-          </p>
-
-          <div class="card-meta">
-            <span class="card-tag chip chip-butter">automation</span>
-            <span class="card-tag chip chip-butter">productivity</span>
-          </div>
-
-          <div class="card-footer">
-            <a href="https://github.com/Pallavighxsh/present_me" target="_blank" class="card-link">
-              view code →
-            </a>
-          </div>
-        </div>
-      </article>
-
-    </div>
-
-    <!-- Closing Note -->
-    <div class="card projects-note">
-      <p>
-        Most of what I build starts small—then evolves into systems, tools, or frameworks. 
-        I'm interested in the space where content, structure, and usability meet.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-    <!-- =========================
-         WRITING & DESIGN
-    ========================== -->
-    <section class="page-section" id="writing">
-      <div class="container">
-
-        <!-- Section Header -->
-        <div class="section-header">
-          <div class="section-dot dot-mint"></div>
-          <h2 class="section-title">writing & design</h2>
-          <div class="section-line"></div>
-        </div>
-
-        <!-- Section Intro -->
-        <div class="card writing-intro">
-          <p class="writing-intro-text">
-            Writing is where most of my ideas begin. It’s how I test clarity, refine thinking, 
-            and explore the intersection of content, strategy, and creativity.
-          </p>
-          <p class="writing-intro-sub">
-            These platforms capture different parts of that process—from structured analysis to visual experimentation.
-          </p>
-        </div>
-
-        <div class="writing-grid">
-
-          <!-- WORDPRESS -->
-          <a 
-            href="http://pallavighxsh.wordpress.com/" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            class="card writing-card"
-          >
-            <div class="writing-card-inner">
-
-              <div class="writing-meta">
-                <span class="writing-type">long-form</span>
-              </div>
-
-              <div class="writing-title">
-                WordPress Blog
-              </div>
-
-              <p class="writing-desc">
-                Essays on book publishing, digital strategy, and the occasional deep dive into 
-                how content shapes product thinking.
-              </p>
-
-              <p class="writing-angle">
-                A space for slower thinking—connecting ideas across industries and disciplines.
-              </p>
-
-              <div class="writing-footer">
-                <span class="writing-cta">read →</span>
-              </div>
-
-            </div>
-          </a>
-
-
-          <!-- CHESS BLOG -->
-          <a 
-            href="https://www.chess.com/blog/Pallavighxsh" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            class="card writing-card"
-          >
-            <div class="writing-card-inner">
-
-              <div class="writing-meta">
-                <span class="writing-type">analysis</span>
-              </div>
-
-              <div class="writing-title">
-                Chess Blog
-              </div>
-
-              <p class="writing-desc">
-                Game analysis, study notes, and breakdowns of positions, patterns, and decisions.
-              </p>
-
-              <p class="writing-angle">
-                Where structured thinking becomes explicit—translating intuition into explanation.
-              </p>
-
-              <div class="writing-footer">
-                <span class="writing-cta">explore →</span>
-              </div>
-
-            </div>
-          </a>
-
-
-<!-- DESIGN PORTFOLIO -->
-<a 
-  href="http://pallavighxsh.github.io/design/" 
-  target="_blank" 
-  rel="noopener noreferrer"
-  class="card writing-card"
->
-  <div class="writing-card-inner">
-
-    <div class="writing-meta">
-      <span class="writing-type">visual</span>
-    </div>
-
-    <div class="writing-title">
-      Design Portfolio
-    </div>
-
-    <p class="writing-desc">
-      A collection of visual experiments, illustrations, and design explorations.
-    </p>
-
-    <p class="writing-angle">
-      A different mode of thinking—less structured, more intuitive, still intentional.
-    </p>
-
-    <div class="writing-footer">
-      <span class="writing-cta">view work →</span>
-    </div>
-
-  </div>
-</a>
-
-        <!-- Section Closing Note -->
-        <div class="card writing-note">
-          <p>
-            Across formats, the goal is the same: make ideas clearer, more engaging, and easier to work with.
-          </p>
-        </div>
-
-      </div>
-    </section>
 
 
 </main>
 
-    <!-- =========================
-         CONTACT / FOOTER
-    ========================== -->
-    <footer class="site-footer">
-      <div class="container">
+<footer class="site-footer" id="contact"><div class="container">
+<div class="footer-inner">
+<div><div class="ct-label">say hello</div>
+<h2 class="card ct-title" data-pop="I read every message, promise 💌">got a small team that needs a strategist who can build and design? let’s talk.</h2>
+<p class="card ct-subtext">I’ve worked in a small publishing team, so I’m used to wearing several hats. Tell me what you’re building and where the content, the product or the visuals feel stuck. I’ll start with a skeleton so we’re on the same page before anything gets polished.</p>
+<div class="card footer-info"><div><div class="footer-heading">email</div><a href="mailto:pallavighosh09@gmail.com" class="footer-link">pallavighosh09@gmail.com</a></div>
+<div><div class="footer-heading">elsewhere</div><div class="footer-socials"><a href="https://www.linkedin.com/in/pallavighxsh/" target="_blank" rel="noopener">linkedin</a><a href="https://pallavighxsh.wordpress.com/" target="_blank" rel="noopener">wordpress blog</a><a href="https://www.chess.com/blog/Pallavighxsh" target="_blank" rel="noopener">chess blog</a></div></div></div></div>
+<div><form class="contact-form" id="contactForm">
+<div class="form-row"><input type="text" id="fn" placeholder="your name" required><input type="email" id="fe" placeholder="your email" required></div>
+<textarea id="fm" placeholder="tell me about your brand" required></textarea>
+<div class="form-footer"><span class="form-note">Your message is important to me. Please wait 24 hours so that I can give a thoughtful reply.</span><button type="submit" class="contact-btn btn-primary">send message →</button></div></form></div>
+</div>
+<div class="card footer-bottom"><p>© 2026 Pallavi Ghosh · built with curiosity, Inkscape and a bit too much chess</p></div>
+</div></footer>
 
-        <div class="footer-inner">
+<div class="lb" id="lb"><button class="lb-btn lb-x" aria-label="close">✕</button><button class="lb-btn lb-prev" aria-label="previous">←</button>
+<div class="lb-box"><img id="lbi" alt=""><div class="lb-cap" id="lbc"></div></div><button class="lb-btn lb-next" aria-label="next">→</button></div>
 
-          <!-- LEFT: TEXT + INFO -->
-          <div class="footer-left">
+<div id="page-bottom"></div>
+<script>
+/* Lightbox: click any .shot to enlarge; ←/→ move within its gallery; Esc or backdrop closes */
+(function () {
+  var lb = document.getElementById('lb');
+  if (!lb) return;
+  var img = document.getElementById('lbi');
+  var cap = document.getElementById('lbc');
+  var prev = lb.querySelector('.lb-prev');
+  var next = lb.querySelector('.lb-next');
+  var closeBtn = lb.querySelector('.lb-x');
+  var items = [], idx = 0, lastFocus = null;
 
-            <div class="footer-intro">
-              <div class="ct-label">open to collaborations</div>
+  function show(i) {
+    idx = (i + items.length) % items.length;
+    var shot = items[idx];
+    var src = shot.querySelector('img');
+    img.src = src.currentSrc || src.src;
+    img.alt = src.alt || '';
+    cap.textContent = shot.getAttribute('data-cap') || src.alt || '';
+    var multi = items.length > 1;
+    prev.style.display = next.style.display = multi ? '' : 'none';
+  }
+  function open(shot) {
+    var gallery = shot.closest('.gallery');
+    items = Array.prototype.slice.call(gallery.querySelectorAll('.shot'));
+    lastFocus = shot;
+    lb.classList.toggle('wide', gallery.hasAttribute('data-wide'));
+    show(items.indexOf(shot));
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+  function close() {
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+    img.removeAttribute('src');
+    if (lastFocus) lastFocus.focus();
+  }
 
-              <h2 class="card ct-title">
-                let’s build something thoughtful, useful, or a little unexpected 🚀
-              </h2>
+  document.addEventListener('click', function (e) {
+    var shot = e.target.closest && e.target.closest('.shot');
+    if (shot && !lb.contains(shot)) { open(shot); }
+  });
+  lb.addEventListener('click', function (e) {
+    if (e.target === lb) close();
+  });
+  closeBtn.addEventListener('click', close);
+  prev.addEventListener('click', function (e) { e.stopPropagation(); show(idx - 1); });
+  next.addEventListener('click', function (e) { e.stopPropagation(); show(idx + 1); });
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(idx - 1);
+    else if (e.key === 'ArrowRight') show(idx + 1);
+  });
+})();
+  (function () {
+  var form = document.getElementById('contactForm');
+  if (!form) return;
+  var btn = form.querySelector('.contact-btn');
+  var note = form.querySelector('.form-note');
 
-              <p class="card ct-subtext">
-                I am particularly interested in building web apps and content systems. If you're into chess, you've already got me! I also love all things creative, no matter which creative industry.
-              </p>
-            </div>
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var original = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'sending…';
 
-            <!-- Contact Info -->
-            <div class="card footer-info">
-
-              <div class="footer-block">
-                <div class="footer-heading">email</div>
-                <a href="mailto:pallavighosh09@gmail.com" class="footer-link">
-                  pallavighosh09@gmail.com
-                </a>
-              </div>
-      
-                <div class="footer-heading">elsewhere</div>
-                <div class="footer-socials">
-                  <a href="https://www.linkedin.com/in/pallavighxsh/" target="_blank">linkedin</a>
-                  <a href="http://pallavighxsh.wordpress.com/" target="_blank">wordpress blog</a>
-            
-                </div>
-              </div>
-
-            </div>
-
-          </div>
-
-
-          <!-- RIGHT: FORM (LARGER, PRIMARY) -->
-          <div class="footer-right">
-
-            <form class="contact-form large" id="contactForm">
-
-              <div class="form-row">
-                <input 
-                  type="text" 
-                  placeholder="your name" 
-                  required
-                >
-                <input 
-                  type="email" 
-                  placeholder="your email" 
-                  required
-                >
-              </div>
-
-              <textarea 
-                placeholder="what do you want to build?" 
-                required
-              ></textarea>
-
-              <div class="form-footer">
-                <span class="form-note">
-                  Tell me about your idea, problem, or half-formed concept.
-                </span>
-
-                <button type="submit" class="contact-btn btn-primary">
-                  send message →
-                </button>
-              </div>
-
-            </form>
-
-          </div>
-
-        </div>
-
-        <!-- Bottom Bar -->
-        <div class="card footer-bottom">
-          <p>
-            © 2026 Pallavi Ghosh · built with curiosity, caffeine, and a bit too much chess
-          </p>
-        </div>
-
-      </div>
-    </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+    fetch('https://formsubmit.co/ajax/pallavighosh09@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        name: document.getElementById('fn').value,
+        email: document.getElementById('fe').value,
+        message: document.getElementById('fm').value,
+        _subject: 'New message from your portfolio',
+        _replyto: document.getElementById('fe').value,
+        _captcha: 'false'
+      })
+    })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (data.success === 'true' || data.success === true) {
+          form.reset();
+          btn.textContent = 'sent ✓';
+          note.textContent = 'Thanks! Your message is on its way.';
+        } else {
+          throw new Error('failed');
+        }
+      })
+      .catch(function () {
+        btn.textContent = original;
+        note.textContent = 'Something went wrong. Please email me directly at pallavighosh09@gmail.com.';
+      })
+      .finally(function () {
+        setTimeout(function () { btn.disabled = false; btn.textContent = original; }, 3000);
+      });
+  });
+})();
+</script>
+<script src="script.js"></script></body></html>
