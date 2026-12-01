@@ -186,12 +186,6 @@ a.card.intro:hover .intro-text{color:var(--accent)}
 .footer-link{font-size:16px;font-weight:500;transition:color .2s}.footer-link:hover{color:var(--accent)}
 .footer-socials{display:flex;flex-wrap:wrap;gap:14px}
 .footer-socials a{font-size:16px;color:var(--muted);transition:color .2s,transform .2s}.footer-socials a:hover{color:var(--text);transform:translateY(-2px)}
-.contact-form{display:flex;flex-direction:column;gap:14px;padding:26px;border-radius:var(--radius);background:linear-gradient(135deg,var(--nebula),var(--cosmos-soft))}
-.contact-form input,.contact-form textarea{width:100%;padding:13px 16px;border:1.5px solid transparent;border-radius:12px;background:rgba(255,255,255,.92);color:var(--text);font:inherit;font-size:15px;transition:border-color .2s,box-shadow .2s}
-.contact-form textarea{min-height:110px;resize:vertical}
-.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--cosmos);box-shadow:0 0 0 3px rgba(99,130,196,.3)}
-.form-row{display:flex;gap:12px}
-.form-footer{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .form-note{font-size:13px;color:var(--muted);max-width:55%;line-height:1.5}
 .contact-btn{padding:12px 24px;font-size:15px;font-weight:600;border-radius:var(--radius-pill)}
 .footer-bottom{margin-top:40px;padding:16px 22px;text-align:center}.footer-bottom p{font-size:14px;color:var(--muted)}
